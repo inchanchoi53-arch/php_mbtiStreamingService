@@ -1,4 +1,4 @@
-// SONORA Spotify 플레이어
+// MUTI Spotify 플레이어
 // 화면과 데이터는 모두 PHP가 만들고, 이 파일은 브라우저에서만 동작하는 Spotify 재생(Web Playback SDK)만 담당합니다.
 (() => {
   "use strict";
@@ -368,7 +368,7 @@
   function connectPlayer() {
     if (state.player || !window.Spotify) return;
     const player = new window.Spotify.Player({
-      name: "SONORA Web Player",
+      name: "MUTI Web Player",
       getOAuthToken: (callback) => callback(state.accessToken),
       volume: state.volume,
     });
@@ -464,7 +464,7 @@
 
   function requireAppLogin() {
     if (config.loggedIn) return true;
-    setStatus("음악을 재생하려면 먼저 SONORA에 로그인해 주세요.");
+    setStatus("음악을 재생하려면 먼저 MUTI에 로그인해 주세요.");
     window.location.assign(config.loginUrl);
     return false;
   }

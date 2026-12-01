@@ -176,7 +176,7 @@ function render_page_start(string $activeTab, string $title): void
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title><?= h($title) ?> — SONORA</title>
+  <title><?= h($title) ?> — MUTI</title>
   <link rel="stylesheet" href="<?= h(asset_url('assets/style.css')) ?>">
 </head>
 <body
@@ -190,7 +190,7 @@ function render_page_start(string $activeTab, string $title): void
     <header class="topbar">
       <a class="topbar-brand" href="index.php">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>SONORA</span>
+        <span>MUTI</span>
       </a>
       <nav class="main-nav" aria-label="메인 메뉴">
         <?php foreach ($tabs as $tab => [$href, $label]): ?>
@@ -296,8 +296,8 @@ function render_auth_dialog(string $mode): void
   <div class="auth-dialog-backdrop">
     <section class="auth-dialog" role="dialog" aria-modal="true" aria-labelledby="auth-dialog-title">
       <a class="auth-dialog-close" href="<?= h($closeUrl) ?>" aria-label="닫기">×</a>
-      <p class="auth-dialog-kicker">SONORA ACCOUNT</p>
-      <h2 id="auth-dialog-title"><?= $isLogin ? '다시 만나 반가워요' : 'SONORA와 함께 시작해요' ?></h2>
+      <p class="auth-dialog-kicker">MUTI ACCOUNT</p>
+      <h2 id="auth-dialog-title"><?= $isLogin ? '다시 만나 반가워요' : 'MUTI와 함께 시작해요' ?></h2>
       <p class="auth-dialog-description">
         <?= $isLogin ? '로그인하고 나만의 음악을 이어 들어보세요.' : '계정을 만들고 나만의 음악 경험을 시작해 보세요.' ?>
       </p>

@@ -23,7 +23,7 @@ set_exception_handler(function (Throwable $error): void {
     if (!headers_sent()) {
         http_response_code(500);
     }
-    echo '<!doctype html><meta charset="utf-8"><title>오류 — SONORA</title>'
+    echo '<!doctype html><meta charset="utf-8"><title>오류 — MUTI</title>'
         . '<p style="font-family:sans-serif;padding:40px">요청을 처리하지 못했어요. 잠시 후 다시 시도해 주세요. '
         . '<a href="index.php">홈으로</a></p>'
         . (app_debug() ? '<pre style="padding:0 40px;white-space:pre-wrap">' . h(implode("\n", debug_messages())) . '</pre>' : '');

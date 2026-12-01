@@ -51,7 +51,7 @@ $scores = $account['mbti'] ?? DEFAULT_MBTI_SCORES;
 render_page_start('mypage', '마이페이지');
 ?>
 <section class="tab-page" aria-labelledby="mypage-title">
-  <p class="section-kicker">MY SONORA</p>
+  <p class="section-kicker">MY MUTI</p>
   <h1 id="mypage-title">마이페이지</h1>
   <p class="tab-page-description">내 계정 정보와 플레이리스트를 관리하세요.</p>
 

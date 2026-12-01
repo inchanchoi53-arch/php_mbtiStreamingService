@@ -26,7 +26,7 @@ render_page_start('home', '홈');
 ?>
 <section class="home-hero" aria-labelledby="home-hero-title">
   <h1 id="home-hero-title">나의 성격으로 발견하는 음악</h1>
-  <p>MBTI에 따른 음악 추천부터 자유로운 음악 탐색까지. SONORA에서 나만의 플레이리스트를 만들어보세요.</p>
+  <p>MBTI에 따른 음악 추천부터 자유로운 음악 탐색까지. MUTI에서 나만의 플레이리스트를 만들어보세요.</p>
   <?php if (!$user): ?>
     <a class="play-cta" href="<?= h(signup_url()) ?>">회원가입</a>
   <?php endif; ?>
@@ -34,7 +34,7 @@ render_page_start('home', '홈');
 
 <section class="home-explore" aria-labelledby="home-explore-title">
   <div class="home-explore-heading">
-    <p class="section-kicker">EXPLORE SONORA</p>
+    <p class="section-kicker">EXPLORE MUTI</p>
     <h2 id="home-explore-title">당신만의 음악을 찾아보세요</h2>
   </div>
   <div class="home-explore-grid">
