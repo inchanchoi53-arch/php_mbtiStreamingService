@@ -50,9 +50,11 @@ assets/         CSS, Spotify 재생 스크립트
 
 ## 팀원 및 역할
 
-| 이름 | 담당 | 주요 파일 |
-| --- | --- | --- |
-| 최인찬 | 회원가입/로그인, 세션 관리, 홈 장르 탐색, 음악 검색 | `inc/users.php`, `inc/auth.php`, `index.php`, `search.php` |
-| 김용원 | DB 연결, 화면 디자인, 공통 레이아웃, 폼 처리, 서버 배포 | `inc/db.php`, `assets/style.css`, `inc/view.php`, `action.php` |
-| 송주원 | MBTI 추천 알고리즘, 곡 상세 및 유사 곡 추천 | `inc/mbti.php`, `inc/music.php`, `recommend.php`, `track.php` |
-| 김채원 | 플레이리스트 기능, Spotify 재생 연동 | `inc/playlists.php`, `mypage.php`, `assets/player.js` |
+| 이름 | 담당 |
+| --- | --- |
+| 김채원 | 데이터셋 확인, 초기 데이터 전처리 |
+| 김용원 | 데이터 정규화, ERD 설계, Oracle 테이블 생성 |
+| 최인찬 | 데이터베이스와 서버, 웹 연동 |
+| 송주원 | 로그인, 사용자 정보 저장 |
+
+플레이리스트 기능과 웹페이지는 다 같이 구현했고, 데이터 무결성과 SQL 쿼리 검증도 팀원 모두가 함께 했습니다.
